@@ -1,0 +1,89 @@
+---
+layout: default
+title: "Datenschutzerklärung für die App GRID"
+permalink: /datenschutz
+---
+
+# Datenschutzerklärung für die App GRID
+
+Stand: Dezember 2026 · ⚖️ Entwurf, vor dem Launch prüfen lassen
+
+## 1. Wer ist verantwortlich?
+
+[VORNAME NACHNAME], [STRASSE NR], [PLZ ORT], Deutschland
+E-Mail: [SUPPORT-E-MAIL]
+
+GRID ist ein privates, nicht-kommerzielles Projekt. Ein Datenschutzbeauftragter ist nicht vorgeschrieben.
+
+## 2. Das Wichtigste in Kürze
+
+- **Lesen geht ohne Konto.** Wir sammeln so wenig wie möglich.
+- **Keine Werbung, kein Tracking, keine Werbe-ID, kein Standort.**
+- Daten liegen bei **Supabase in Frankfurt (EU)**.
+- Du kannst dein **Konto und alle Beiträge jederzeit in der App löschen**.
+
+## 3. Welche Daten wir verarbeiten
+
+### 3.1 Beim Lesen (ohne Konto)
+
+Damit Stimmen und Einstellungen funktionieren, legt die App beim ersten Start ein **anonymes Konto** an (eine zufällige ID, kein Name, keine E-Mail). Beim Laden von Inhalten wird technisch deine **IP-Adresse** an unsere Server übertragen. Server-Protokolle löscht Supabase nach wenigen Tagen.
+Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der App) und lit. f (sicherer Betrieb).
+
+### 3.2 Mit Konto (zum Schreiben)
+
+| Daten | Wofür |
+|---|---|
+| E-Mail-Adresse (bei Anmeldung mit E-Mail, Apple oder Google; bei Apple ggf. eine anonyme Weiterleitungsadresse) | Anmeldung, Konto wiederherstellen |
+| Name und Profilbild-Link, falls Apple oder Google sie bei der Anmeldung mitschicken | werden mit den Anmeldedaten gespeichert, aber **nicht** in der App angezeigt |
+| Passwort (nur bei E-Mail-Anmeldung, verschlüsselt gespeichert) | Anmeldung |
+| Nutzername, Bestätigung „mindestens 16“, Zustimmung zu den Regeln | Community |
+| Chat-Nachrichten, Kommentare, Wünsche, Gerüchte-Stimmen, Bewertungen, Likes, Tipps, Ligen | die Funktionen der App |
+| Meldungen und Blockierungen | Schutz der Community, Moderation |
+
+Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Nutzungsvertrag), für Moderation lit. f (berechtigtes Interesse an einer sicheren Community).
+
+**Öffentlich sichtbar** sind nur dein Nutzername, dein Profil (Farbe, Beitrittsdatum) und deine Beiträge. Wer was geliked oder getippt hat, ist privat (Ranglisten zeigen Punkte pro Nutzername).
+
+### 3.3 Erinnerungen
+
+Erinnerungen an Termine plant dein Handy selbst als lokale Mitteilung. Dafür werden keine Daten an uns gesendet.
+
+### 3.4 Inhalte von anderen Anbietern
+
+Der Feed zeigt Titel, Vorschaubilder und Links von Verlagen, YouTube, Podcasts und Bluesky. Vorschaubilder werden direkt von den Servern dieser Anbieter geladen, dabei sieht der Anbieter deine IP-Adresse. Tippst du auf einen Beitrag, öffnet er sich im Browser beim jeweiligen Anbieter, dort gilt dessen Datenschutzerklärung. Rennkalender und Ergebnisse laden wir über unsere Server von frei verfügbaren Datenquellen, dabei werden keine Daten von dir weitergegeben.
+
+## 4. Dienstleister
+
+| Dienst | Zweck | Ort |
+|---|---|---|
+| Supabase Inc. | Datenbank, Anmeldung, Speicher | Server in Frankfurt (AWS eu-central-1). Auftragsverarbeitungsvertrag mit EU-Standardvertragsklauseln. |
+| Apple (Mit Apple anmelden), Google (Mit Google anmelden) | Anmeldung, wenn du diesen Weg wählst | Es gelten zusätzlich die Datenschutzbestimmungen von Apple bzw. Google. |
+| Apple App Store, Google Play | Herunterladen der App | eigene Verantwortung der Stores |
+
+Wir verkaufen keine Daten und geben sie nicht für Werbung weiter.
+
+## 5. Wie lange wir Daten speichern
+
+- Konto und Beiträge: bis du das Konto löschst.
+- Server-Protokolle: wenige Tage.
+
+## 6. Deine Rechte
+
+Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Schreib dafür an [SUPPORT-E-MAIL].
+**Löschen geht sofort selbst:** Profil → „Konto und Daten löschen“. Mehr unter [Konto löschen](konto-loeschen).
+Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. der Behörde deines Bundeslandes.
+
+## 7. Alter
+
+Lesen ist für alle möglich. Schreiben ist erst ab 16 Jahren erlaubt (Selbstauskunft).
+
+## 8. Änderungen
+
+Wenn sich die App ändert (z. B. anonyme Nutzungsstatistik oder Push-Mitteilungen), passen wir diese Erklärung an. Das Datum oben zeigt den Stand.
+
+---
+
+# Privacy policy (English summary)
+
+Controller: [VORNAME NACHNAME], [STRASSE NR], [PLZ ORT], Germany, [SUPPORT-E-MAIL].
+GRID works without an account for reading (an anonymous random ID is created). To post, you need an account (email, Apple or Google). We store your email, the name your sign-in provider may send (not shown in the app), your username, your posts, likes, ratings, predictions, reports and blocks. Data is hosted by Supabase in Frankfurt (EU). No ads, no tracking, no location. Feed thumbnails are loaded from the publishers' servers. You can delete your account and all posts at any time in the app (Profile → „Konto und Daten löschen“). Your GDPR rights (access, rectification, erasure, restriction, portability, objection) can be exercised via [SUPPORT-E-MAIL].
