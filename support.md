@@ -10,7 +10,7 @@ GRID ist eine kostenlose, inoffizielle Fan-App für den Grand-Prix-Sport: Rennka
 
 ## Kontakt
 
-Schreib uns an **[SUPPORT-E-MAIL]**. Wir antworten in der Regel innerhalb von 48 Stunden.
+Schreib uns an **gridfans.app@gmail.com**. Wir antworten in der Regel innerhalb von 48 Stunden.
 
 ## Häufige Fragen
 
@@ -35,4 +35,4 @@ Nein. Keine Werbung, kein Abo.
 
 # GRID – Help and contact (English)
 
-Contact: **[SUPPORT-E-MAIL]** (reply usually within 48 hours). Report or block: long-press a message. Delete account: Profile → „Konto und Daten löschen“ or see [Delete account](konto-loeschen). The app is currently in German.
+Contact: **gridfans.app@gmail.com** (reply usually within 48 hours). Report or block: long-press a message. Delete account: Profile → „Konto und Daten löschen“ or see [Delete account](konto-loeschen). The app is currently in German.

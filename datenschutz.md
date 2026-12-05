@@ -11,7 +11,7 @@ Stand: Dezember 2026 · ⚖️ Entwurf, vor dem Launch prüfen lassen
 ## 1. Wer ist verantwortlich?
 
 Alexander Brils, Bahrenfelder Straße 133, 22765 Hamburg, Deutschland
-E-Mail: [SUPPORT-E-MAIL]
+E-Mail: gridfans.app@gmail.com
 
 GRID ist ein privates, nicht-kommerzielles Projekt. Ein Datenschutzbeauftragter ist nicht vorgeschrieben.
 
@@ -69,7 +69,7 @@ Wir verkaufen keine Daten und geben sie nicht für Werbung weiter.
 
 ## 6. Deine Rechte
 
-Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Schreib dafür an [SUPPORT-E-MAIL].
+Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Schreib dafür an gridfans.app@gmail.com.
 **Löschen geht sofort selbst:** Profil → „Konto und Daten löschen“. Mehr unter [Konto löschen](konto-loeschen).
 Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. der Behörde deines Bundeslandes.
 
@@ -85,5 +85,5 @@ Wenn sich die App ändert (z. B. anonyme Nutzungsstatistik oder Push-Mitteilunge
 
 # Privacy policy (English summary)
 
-Controller: Alexander Brils, Bahrenfelder Straße 133, 22765 Hamburg, Germany, [SUPPORT-E-MAIL].
-GRID works without an account for reading (an anonymous random ID is created). To post, you need an account (email, Apple or Google). We store your email, the name your sign-in provider may send (not shown in the app), your username, your posts, likes, ratings, predictions, reports and blocks. Data is hosted by Supabase in Frankfurt (EU). No ads, no tracking, no location. Feed thumbnails are loaded from the publishers' servers. You can delete your account and all posts at any time in the app (Profile → „Konto und Daten löschen“). Your GDPR rights (access, rectification, erasure, restriction, portability, objection) can be exercised via [SUPPORT-E-MAIL].
+Controller: Alexander Brils, Bahrenfelder Straße 133, 22765 Hamburg, Germany, gridfans.app@gmail.com.
+GRID works without an account for reading (an anonymous random ID is created). To post, you need an account (email, Apple or Google). We store your email, the name your sign-in provider may send (not shown in the app), your username, your posts, likes, ratings, predictions, reports and blocks. Data is hosted by Supabase in Frankfurt (EU). No ads, no tracking, no location. Feed thumbnails are loaded from the publishers' servers. You can delete your account and all posts at any time in the app (Profile → „Konto und Daten löschen“). Your GDPR rights (access, rectification, erasure, restriction, portability, objection) can be exercised via gridfans.app@gmail.com.
