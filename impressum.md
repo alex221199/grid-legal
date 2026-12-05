@@ -8,9 +8,9 @@ permalink: /impressum
 
 **Angaben gemäß § 5 DDG**
 
-[VORNAME NACHNAME]
-[STRASSE NR]
-[PLZ ORT]
+Alexander Brils
+Bahrenfelder Straße 133
+22765 Hamburg
 Deutschland
 
 **Kontakt**
@@ -18,7 +18,7 @@ E-Mail: [SUPPORT-E-MAIL]
 Zweiter Kontaktweg: Kontaktformular / Antwort per E-Mail innerhalb von 48 Stunden *(⚖️ ob das als zweite Kontaktmöglichkeit reicht, ist umstritten; sicher ist eine Telefonnummer)*
 
 **Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV**
-[VORNAME NACHNAME], Anschrift wie oben
+Alexander Brils, Anschrift wie oben
 
 **Zentrale Kontaktstelle nach dem Digital Services Act (Art. 11, 12 DSA)**
 E-Mail: [SUPPORT-E-MAIL] · Sprachen: Deutsch, Englisch

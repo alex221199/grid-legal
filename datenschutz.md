@@ -10,7 +10,7 @@ Stand: Dezember 2026 · ⚖️ Entwurf, vor dem Launch prüfen lassen
 
 ## 1. Wer ist verantwortlich?
 
-[VORNAME NACHNAME], [STRASSE NR], [PLZ ORT], Deutschland
+Alexander Brils, Bahrenfelder Straße 133, 22765 Hamburg, Deutschland
 E-Mail: [SUPPORT-E-MAIL]
 
 GRID ist ein privates, nicht-kommerzielles Projekt. Ein Datenschutzbeauftragter ist nicht vorgeschrieben.
@@ -85,5 +85,5 @@ Wenn sich die App ändert (z. B. anonyme Nutzungsstatistik oder Push-Mitteilunge
 
 # Privacy policy (English summary)
 
-Controller: [VORNAME NACHNAME], [STRASSE NR], [PLZ ORT], Germany, [SUPPORT-E-MAIL].
+Controller: Alexander Brils, Bahrenfelder Straße 133, 22765 Hamburg, Germany, [SUPPORT-E-MAIL].
 GRID works without an account for reading (an anonymous random ID is created). To post, you need an account (email, Apple or Google). We store your email, the name your sign-in provider may send (not shown in the app), your username, your posts, likes, ratings, predictions, reports and blocks. Data is hosted by Supabase in Frankfurt (EU). No ads, no tracking, no location. Feed thumbnails are loaded from the publishers' servers. You can delete your account and all posts at any time in the app (Profile → „Konto und Daten löschen“). Your GDPR rights (access, rectification, erasure, restriction, portability, objection) can be exercised via [SUPPORT-E-MAIL].
