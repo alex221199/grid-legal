@@ -7,3 +7,6 @@ baseurl: /grid-legal
 app_live: false
 app_store_id: "6843410808"
 app_store_url: https://apps.apple.com/app/id6843410808
+# Saisonpause-Schwerpunkt auf der Landingpage; ab Wintertests (24.02.2027) auf false stellen
+season_pause: true
+season_start: "2027-03-14"

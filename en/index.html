@@ -11,9 +11,15 @@ permalink: /en/
       <span class="links"><a href="#features">Features</a><a href="{{ '/presse#english' | relative_url }}">Press</a><a href="{{ '/' | relative_url }}">DE</a></span></nav>
     <div class="hero-grid">
       <div>
+        {% if site.season_pause %}
+        <div class="kicker">Off-season · <span class="countdown"><b class="days">97</b> days until Bahrain</span></div>
+        <h1>The break is long. GRID makes it shorter.</h1>
+        <p class="lead">Until the season starts in Bahrain, GRID turns into a rumour mill: vote on which rumours are true, predict the 2027 season and never miss a date before the first race.</p>
+        {% else %}
         <div class="kicker">By fans, for fans</div>
         <h1>Your race weekend. Your community.</h1>
         <p class="lead">GRID is the app for Formula 1 fans: race calendar, results, stats, fan chat and predictions. And you decide what gets built next.</p>
+        {% endif %}
         <ul class="badges"><li>✓ Free</li><li>✓ No ads</li><li>✓ No subscription</li><li>✓ No tracking</li><li>✓ 15 languages</li></ul>
         {% include cta.html lang="en" %}
       </div>
@@ -24,6 +30,13 @@ permalink: /en/
     </div>
   </div>
 </div>
+
+{% if site.season_pause %}
+<section id="saisonpause"><div class="wrap">
+  <h2>How to survive the off-season</h2>
+  <div class="features"><div class="card"><div class="ic">🗞️</div><h3>Rumour mill</h3><p>Every rumour with a source. Vote: believe it or not. Later we reveal whether it was true or fake news.</p></div><div class="card"><div class="ic">🎯</div><h3>2027 predictions and season bingo</h3><p>Predict the 2027 drivers’ and constructors’ champions and fill in a 10-question bingo card. With leagues for your friends.</p></div><div class="card"><div class="ic">📅</div><h3>Every date until Bahrain</h3><p>Awards gala, car launches, winter testing: all in your time zone, with a fan chat.</p></div></div>
+</div></section>
+{% endif %}
 
 <section id="features"><div class="wrap">
   <h2>Everything for race weekend</h2>
@@ -65,6 +78,7 @@ permalink: /en/
   {% include cta.html lang="en" %}
 </div></section>
 
+<script>(function(){var d=Math.ceil((new Date('{{ site.season_start }}T12:00:00Z')-new Date())/864e5);document.querySelectorAll('.days').forEach(function(e){if(d>0)e.textContent=d;else e.closest('.countdown').style.display='none';});})();</script>
 <footer><div class="wrap">
   <a href="{{ '/support' | relative_url }}">Support</a><a href="{{ '/datenschutz' | relative_url }}">Privacy</a><a href="{{ '/impressum' | relative_url }}">Legal notice</a><a href="{{ '/konto-loeschen' | relative_url }}">Delete account</a><a href="{{ '/presse' | relative_url }}">Press</a>
   <p>GRID is an unofficial fan app and is not affiliated with Formula 1, the FIA, Formula One Licensing B.V. or any team. F1 and FORMULA 1 are trademarks of Formula One Licensing B.V.</p>
