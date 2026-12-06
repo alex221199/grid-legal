@@ -1,3 +1,9 @@
 title: GRID
 lang: de
 markdown: kramdown
+url: https://alex221199.github.io
+baseurl: /grid-legal
+# App Store: auf true stellen, sobald Apple die App freigegeben hat
+app_live: false
+app_store_id: "6843410808"
+app_store_url: https://apps.apple.com/app/id6843410808
