@@ -3,10 +3,9 @@ layout: default
 title: "Datenschutzerklärung für die App GRID"
 permalink: /datenschutz
 ---
-
 # Datenschutzerklärung für die App GRID
 
-Stand: Dezember 2026 · ⚖️ Entwurf, vor dem Launch prüfen lassen
+Stand: 06. Dezember 2026 · ⚖️ Entwurf, vor dem Launch prüfen lassen
 
 ## 1. Wer ist verantwortlich?
 
@@ -44,9 +43,13 @@ Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Nutzungsvertrag), für Moderation l
 
 **Öffentlich sichtbar** sind nur dein Nutzername, dein Profil (Farbe, Beitrittsdatum) und deine Beiträge. Wer was geliked oder getippt hat, ist privat (Ranglisten zeigen Punkte pro Nutzername).
 
-### 3.3 Erinnerungen
+### 3.3 Push-Mitteilungen und Erinnerungen
 
-Erinnerungen an Termine plant dein Handy selbst als lokale Mitteilung. Dafür werden keine Daten an uns gesendet.
+Wenn du Mitteilungen erlaubst, speichern wir das **Push-Token** deines Geräts (eine Adresse, über die Mitteilungen zugestellt werden), die Sprache der App und welche Arten von Mitteilungen du bekommen willst (Session-Start, Ergebnisse, Gerüchte, Boxenfunk). Zugestellt wird über den Dienst **Expo** (650 Industries, USA) und Apple bzw. Google. Expo erhält dabei Token und Text der Mitteilung, aber keinen Namen und keine E-Mail.
+Du kannst jede Art im Profil unter „Mitteilungen“ abschalten oder Mitteilungen in den Einstellungen deines Handys ganz verbieten. Wird die App gelöscht, tragen wir das Token aus, sobald Apple oder Google das melden.
+Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (deine Erlaubnis im Handy) und § 25 Abs. 1 TDDDG.
+
+Erinnerungen an einzelne Termine plant dein Handy dagegen selbst als lokale Mitteilung. Dafür werden keine Daten an uns gesendet.
 
 ### 3.4 Inhalte von anderen Anbietern
 
@@ -57,6 +60,7 @@ Der Feed zeigt Titel, Vorschaubilder und Links von Verlagen, YouTube, Podcasts u
 | Dienst | Zweck | Ort |
 |---|---|---|
 | Supabase Inc. | Datenbank, Anmeldung, Speicher | Server in Frankfurt (AWS eu-central-1). Auftragsverarbeitungsvertrag mit EU-Standardvertragsklauseln. |
+| Expo (650 Industries, Inc.) | Zustellung von Push-Mitteilungen | USA, EU-Standardvertragsklauseln |
 | Apple (Mit Apple anmelden), Google (Mit Google anmelden) | Anmeldung, wenn du diesen Weg wählst | Es gelten zusätzlich die Datenschutzbestimmungen von Apple bzw. Google. |
 | Apple App Store, Google Play | Herunterladen der App | eigene Verantwortung der Stores |
 
@@ -79,11 +83,11 @@ Lesen ist für alle möglich. Schreiben ist erst ab 16 Jahren erlaubt (Selbstaus
 
 ## 8. Änderungen
 
-Wenn sich die App ändert (z. B. anonyme Nutzungsstatistik oder Push-Mitteilungen), passen wir diese Erklärung an. Das Datum oben zeigt den Stand.
+Wenn sich die App ändert (z. B. anonyme Nutzungsstatistik), passen wir diese Erklärung an. Das Datum oben zeigt den Stand.
 
 ---
 
 # Privacy policy (English summary)
 
 Controller: Alexander Brils, Bahrenfelder Straße 133, 22765 Hamburg, Germany, gridfans.app@gmail.com.
-GRID works without an account for reading (an anonymous random ID is created). To post, you need an account (email, Apple or Google). We store your email, the name your sign-in provider may send (not shown in the app), your username, your posts, likes, ratings, predictions, reports and blocks. Data is hosted by Supabase in Frankfurt (EU). No ads, no tracking, no location. Feed thumbnails are loaded from the publishers' servers. You can delete your account and all posts at any time in the app (Profile → „Konto und Daten löschen“). Your GDPR rights (access, rectification, erasure, restriction, portability, objection) can be exercised via gridfans.app@gmail.com.
+GRID works without an account for reading (an anonymous random ID is created). To post, you need an account (email, Apple or Google). We store your email, the name your sign-in provider may send (not shown in the app), your username, your posts, likes, ratings, predictions, reports and blocks. Data is hosted by Supabase in Frankfurt (EU). If you allow notifications, we store your device's push token, app language and notification settings; delivery runs via Expo (USA) and Apple/Google. No ads, no tracking, no location. Feed thumbnails are loaded from the publishers' servers. You can delete your account and all posts at any time in the app (Profile → „Konto und Daten löschen“). Your GDPR rights (access, rectification, erasure, restriction, portability, objection) can be exercised via gridfans.app@gmail.com.
