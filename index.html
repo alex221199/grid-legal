@@ -11,9 +11,15 @@ permalink: /
       <span class="links"><a href="#funktionen">Funktionen</a><a href="{{ '/presse' | relative_url }}">Presse</a><a href="{{ '/en/' | relative_url }}">EN</a></span></nav>
     <div class="hero-grid">
       <div>
+        {% if site.season_pause %}
+        <div class="kicker">Saisonpause · <span class="countdown">Noch <b class="days">97</b> Tage bis Bahrain</span></div>
+        <h1>Die Pause ist lang. GRID macht sie kürzer.</h1>
+        <p class="lead">Bis zum Saisonstart in Bahrain wird GRID zur Gerüchteküche: Stimm ab, welche Gerüchte stimmen, tippe die Saison 2027 und verpasse keinen Termin bis zum ersten Rennen.</p>
+        {% else %}
         <div class="kicker">Von Fans, für Fans</div>
         <h1>Dein Rennwochenende. Deine Community.</h1>
         <p class="lead">GRID ist die App für Formel-1-Fans: Rennkalender, Ergebnisse, Stats, Fan-Chat und Tippspiel. Und ihr entscheidet, was als Nächstes gebaut wird.</p>
+        {% endif %}
         <ul class="badges"><li>✓ Kostenlos</li><li>✓ Keine Werbung</li><li>✓ Kein Abo</li><li>✓ Kein Tracking</li><li>✓ 15 Sprachen</li></ul>
         {% include cta.html lang="de" %}
       </div>
@@ -24,6 +30,13 @@ permalink: /
     </div>
   </div>
 </div>
+
+{% if site.season_pause %}
+<section id="saisonpause"><div class="wrap">
+  <h2>So überstehst du die Saisonpause</h2>
+  <div class="features"><div class="card"><div class="ic">🗞️</div><h3>Gerüchteküche</h3><p>Jedes Gerücht mit Quelle. Stimm ab: glaube ich oder glaube ich nicht. Am Ende wird aufgelöst, ob es stimmt oder eine Ente war.</p></div><div class="card"><div class="ic">🎯</div><h3>Tipps 2027 und Saison-Bingo</h3><p>Tippe Weltmeister und Konstrukteur 2027 und fülle das Bingo mit 10 Fragen. Mit Ligen für deine Freunde.</p></div><div class="card"><div class="ic">📅</div><h3>Alle Termine bis Bahrain</h3><p>FIA-Gala, Team-Präsentationen, Wintertests: alles in deiner Zeit, mit Fan-Chat.</p></div></div>
+</div></section>
+{% endif %}
 
 <section id="funktionen"><div class="wrap">
   <h2>Alles fürs Rennwochenende</h2>
@@ -65,6 +78,7 @@ permalink: /
   {% include cta.html lang="de" %}
 </div></section>
 
+<script>(function(){var d=Math.ceil((new Date('{{ site.season_start }}T12:00:00Z')-new Date())/864e5);document.querySelectorAll('.days').forEach(function(e){if(d>0)e.textContent=d;else e.closest('.countdown').style.display='none';});})();</script>
 <footer><div class="wrap">
   <a href="{{ '/support' | relative_url }}">Support</a><a href="{{ '/datenschutz' | relative_url }}">Datenschutz</a><a href="{{ '/impressum' | relative_url }}">Impressum</a><a href="{{ '/konto-loeschen' | relative_url }}">Konto löschen</a><a href="{{ '/presse' | relative_url }}">Presse</a>
   <p>GRID ist eine inoffizielle Fan-App und nicht mit der Formel 1, der FIA, Formula One Licensing B.V. oder einem Team verbunden. F1 und FORMULA 1 sind Marken von Formula One Licensing B.V.</p>
