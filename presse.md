@@ -8,7 +8,7 @@ permalink: /presse
 
 **GRID: Formel & Grand Prix** ist eine kostenlose App für Formel-1-Fans, ohne Werbung, ohne Abo und ohne Tracking. Rennkalender, Ergebnisse, Statistiken, ein Fan-Chat zu jedem Rennen, ein Tippspiel mit Ligen und eine Wunschliste, über die die Community abstimmt.
 
-**Kontakt:** Alexander Brils · [gridfans.app@gmail.com](mailto:gridfans.app@gmail.com) · [English version below](#english)
+**Kontakt:** Alexander Brils · [gridfans.app@gmail.com](mailto:gridfans.app@gmail.com) · Instagram [@gridfansapp](https://www.instagram.com/gridfansapp/) · [English version below](#english)
 
 ## Downloads
 
@@ -49,7 +49,7 @@ GRID ist kostenlos für das iPhone erhältlich, eine Android-Version ist geplant
 
 **GRID: Grand Prix Racing Fans** is a free app for Formula 1 fans with no ads, no subscription and no tracking: race calendar, results, stats, a fan chat for every race, a prediction game with leagues, and a wishlist the community votes on.
 
-**Contact:** Alexander Brils · [gridfans.app@gmail.com](mailto:gridfans.app@gmail.com) · [Press kit (ZIP)]({{ '/assets/presse/GRID-Presse.zip' | relative_url }})
+**Contact:** Alexander Brils · [gridfans.app@gmail.com](mailto:gridfans.app@gmail.com) · Instagram [@gridfansapp](https://www.instagram.com/gridfansapp/) · [Press kit (ZIP)]({{ '/assets/presse/GRID-Presse.zip' | relative_url }})
 
 **Built by a fan in a week: free Formula 1 companion app GRID launches with no ads and a fan-voted roadmap**
 
