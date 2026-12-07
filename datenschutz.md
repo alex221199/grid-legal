@@ -5,7 +5,7 @@ permalink: /datenschutz
 ---
 # Datenschutzerklärung für die App GRID
 
-Stand: 06. Dezember 2026 · ⚖️ Entwurf, vor dem Launch prüfen lassen
+Stand: 07. Dezember 2026 · ⚖️ Entwurf, vor dem Launch prüfen lassen
 
 ## 1. Wer ist verantwortlich?
 
@@ -45,7 +45,7 @@ Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Nutzungsvertrag), für Moderation l
 
 ### 3.3 Push-Mitteilungen und Erinnerungen
 
-Wenn du Mitteilungen erlaubst, speichern wir das **Push-Token** deines Geräts (eine Adresse, über die Mitteilungen zugestellt werden), die Sprache der App und welche Arten von Mitteilungen du bekommen willst (Session-Start, Ergebnisse, Gerüchte, Boxenfunk). Zugestellt wird über den Dienst **Expo** (650 Industries, USA) und Apple bzw. Google. Expo erhält dabei Token und Text der Mitteilung, aber keinen Namen und keine E-Mail.
+Wenn du Mitteilungen erlaubst, speichern wir das **Push-Token** deines Geräts (eine Adresse, über die Mitteilungen zugestellt werden), die Sprache der App, die Zeitzone deines Handys (z. B. „Europe/Berlin“, kein Standort; damit nachts keine Feed-Mitteilung kommt) und welche Arten von Mitteilungen du bekommen willst (Session-Start, Ergebnisse, Renn-Tipps, Top-Thema im Feed, Gerüchte, Boxenfunk). Zugestellt wird über den Dienst **Expo** (650 Industries, USA) und Apple bzw. Google. Expo erhält dabei Token und Text der Mitteilung, aber keinen Namen und keine E-Mail.
 Du kannst jede Art im Profil unter „Mitteilungen“ abschalten oder Mitteilungen in den Einstellungen deines Handys ganz verbieten. Wird die App gelöscht, tragen wir das Token aus, sobald Apple oder Google das melden.
 Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (deine Erlaubnis im Handy) und § 25 Abs. 1 TDDDG.
 
@@ -90,4 +90,4 @@ Wenn sich die App ändert (z. B. anonyme Nutzungsstatistik), passen wir diese Er
 # Privacy policy (English summary)
 
 Controller: Alexander Brils, Bahrenfelder Straße 133, 22765 Hamburg, Germany, gridfans.app@gmail.com.
-GRID works without an account for reading (an anonymous random ID is created). To post, you need an account (email, Apple or Google). We store your email, the name your sign-in provider may send (not shown in the app), your username, your posts, likes, ratings, predictions, reports and blocks. Data is hosted by Supabase in Frankfurt (EU). If you allow notifications, we store your device's push token, app language and notification settings; delivery runs via Expo (USA) and Apple/Google. No ads, no tracking, no location. Feed thumbnails are loaded from the publishers' servers. You can delete your account and all posts at any time in the app (Profile → „Konto und Daten löschen“). Your GDPR rights (access, rectification, erasure, restriction, portability, objection) can be exercised via gridfans.app@gmail.com.
+GRID works without an account for reading (an anonymous random ID is created). To post, you need an account (email, Apple or Google). We store your email, the name your sign-in provider may send (not shown in the app), your username, your posts, likes, ratings, predictions, reports and blocks. Data is hosted by Supabase in Frankfurt (EU). If you allow notifications, we store your device's push token, app language, time zone (e.g. “Europe/Berlin”, not your location; so feed notifications do not arrive at night) and notification settings; delivery runs via Expo (USA) and Apple/Google. No ads, no tracking, no location. Feed thumbnails are loaded from the publishers' servers. You can delete your account and all posts at any time in the app (Profile → „Konto und Daten löschen“). Your GDPR rights (access, rectification, erasure, restriction, portability, objection) can be exercised via gridfans.app@gmail.com.
