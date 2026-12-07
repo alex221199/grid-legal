@@ -18,6 +18,7 @@ GRID ist ein privates, nicht-kommerzielles Projekt. Ein Datenschutzbeauftragter 
 
 - **Lesen geht ohne Konto.** Wir sammeln so wenig wie möglich.
 - **Keine Werbung, kein Tracking, keine Werbe-ID, kein Standort.**
+- Eine **anonyme Nutzungsstatistik** zählt nur, welche Funktionen geöffnet werden. Sie läuft ohne fremde Dienste und ist im Profil abschaltbar (Abschnitt 3.5).
 - Daten liegen bei **Supabase in Frankfurt (EU)**.
 - Du kannst dein **Konto und alle Beiträge jederzeit in der App löschen**.
 
@@ -55,6 +56,13 @@ Erinnerungen an einzelne Termine plant dein Handy dagegen selbst als lokale Mitt
 
 Der Feed zeigt Titel, Vorschaubilder und Links von Verlagen, YouTube, Podcasts und Bluesky. Vorschaubilder werden direkt von den Servern dieser Anbieter geladen, dabei sieht der Anbieter deine IP-Adresse. Tippst du auf einen Beitrag, öffnet er sich im Browser beim jeweiligen Anbieter, dort gilt dessen Datenschutzerklärung. Rennkalender und Ergebnisse laden wir über unsere Server von frei verfügbaren Datenquellen, dabei werden keine Daten von dir weitergegeben.
 
+### 3.5 Anonyme Nutzungsstatistik
+
+Um zu sehen, welche Funktionen genutzt werden und welche nicht, zählt die App mit, **welche Bereiche geöffnet werden** (z. B. „Tippspiel geöffnet“) und wie oft ein Hinweis auf eine Funktion angezeigt oder angetippt wurde. Mitgeschickt werden nur der Name der Funktion, die Anzahl, das Betriebssystem (iOS/Android) und die App-Version. **Keine Inhalte, kein Standort, keine Werbe-ID, kein Dienst von Dritten:** Die Zahlen liegen nur in unserer eigenen Datenbank bei Supabase in Frankfurt.
+Gespeichert werden ausschließlich **Summen** (z. B. „120 Konten haben diese Woche das Tippspiel geöffnet“). Damit ein Konto nicht doppelt zählt, wird für höchstens eine Woche ein Prüfwert gebildet (ein Hash aus der Konto-ID und einem zufälligen Wert, der täglich bzw. wöchentlich wechselt). Danach werden Prüfwert und Zufallswert gelöscht, die Summen lassen sich keiner Person mehr zuordnen. Dein Handy merkt sich außerdem lokal, welche Bereiche du zuletzt geöffnet hast, damit es dir keine Hinweise auf Funktionen zeigt, die du schon kennst. Das bleibt auf dem Gerät.
+Du kannst die Statistik jederzeit abschalten: Profil → „Anonyme Nutzungsstatistik“. Dann wird nichts gezählt und nichts gesendet.
+Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, die App nach dem tatsächlichen Bedarf weiterzuentwickeln); du kannst jederzeit widersprechen, am einfachsten über den Schalter.
+
 ## 4. Dienstleister
 
 | Dienst | Zweck | Ort |
@@ -70,6 +78,7 @@ Wir verkaufen keine Daten und geben sie nicht für Werbung weiter.
 
 - Konto und Beiträge: bis du das Konto löschst.
 - Server-Protokolle: wenige Tage.
+- Nutzungsstatistik: Prüfwerte höchstens eine Woche, danach nur noch Summen ohne Personenbezug.
 
 ## 6. Deine Rechte
 
@@ -83,11 +92,11 @@ Lesen ist für alle möglich. Schreiben ist erst ab 16 Jahren erlaubt (Selbstaus
 
 ## 8. Änderungen
 
-Wenn sich die App ändert (z. B. anonyme Nutzungsstatistik), passen wir diese Erklärung an. Das Datum oben zeigt den Stand.
+Wenn sich die App ändert, passen wir diese Erklärung an. Das Datum oben zeigt den Stand.
 
 ---
 
 # Privacy policy (English summary)
 
 Controller: Alexander Brils, Bahrenfelder Straße 133, 22765 Hamburg, Germany, gridfans.app@gmail.com.
-GRID works without an account for reading (an anonymous random ID is created). To post, you need an account (email, Apple or Google). We store your email, the name your sign-in provider may send (not shown in the app), your username, your posts, likes, ratings, predictions, reports and blocks. Data is hosted by Supabase in Frankfurt (EU). If you allow notifications, we store your device's push token, app language, time zone (e.g. “Europe/Berlin”, not your location; so feed notifications do not arrive at night) and notification settings; delivery runs via Expo (USA) and Apple/Google. No ads, no tracking, no location. Feed thumbnails are loaded from the publishers' servers. You can delete your account and all posts at any time in the app (Profile → „Konto und Daten löschen“). Your GDPR rights (access, rectification, erasure, restriction, portability, objection) can be exercised via gridfans.app@gmail.com.
+GRID works without an account for reading (an anonymous random ID is created). To post, you need an account (email, Apple or Google). We store your email, the name your sign-in provider may send (not shown in the app), your username, your posts, likes, ratings, predictions, reports and blocks. Data is hosted by Supabase in Frankfurt (EU). If you allow notifications, we store your device's push token, app language, time zone (e.g. “Europe/Berlin”, not your location; so feed notifications do not arrive at night) and notification settings; delivery runs via Expo (USA) and Apple/Google. No ads, no tracking, no location. Anonymous usage statistics count only which features are opened (feature name, count, operating system, app version); they are stored as totals in our own database in Frankfurt, without third-party services, and can be switched off in the profile (“Anonymous usage statistics”). Feed thumbnails are loaded from the publishers' servers. You can delete your account and all posts at any time in the app (Profile → „Konto und Daten löschen“). Your GDPR rights (access, rectification, erasure, restriction, portability, objection) can be exercised via gridfans.app@gmail.com.
